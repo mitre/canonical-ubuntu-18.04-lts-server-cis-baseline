@@ -1,6 +1,6 @@
 # canonical-ubuntu-18.04-lts-server-cis-baseline
 
-InSpec profile to validate the secure configuration of Canonical Ubuntu 18.04 LTS Server against the [CIS'](https://www.cisecurity.org/cis-benchmarks/) - CIS Ubuntu Linux 18.04 LTS Benchmark v2.0.1.
+InSpec profile with tests mapped to the [CIS Ubuntu Linux 18.04 LTS Benchmark v2.0.1](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started
 

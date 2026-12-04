@@ -4,7 +4,7 @@ maintainer: MITRE SAF Team
 copyright: MITRE, 2020
 copyright_email: 
 license: Apache-2.0
-summary: "InSpec Validation Profile for Canonical Ubuntu 18.04 LTS Server CIS"
+summary: "InSpec profile with tests mapped to the CIS Ubuntu Linux 18.04 LTS Benchmark v2.0.1"
 version: 2.0.2
 inspec_version: ">= 4.0"
 
